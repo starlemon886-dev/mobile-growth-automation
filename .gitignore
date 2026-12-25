@@ -1,0 +1,23 @@
+# Environment & secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+secrets/
+*.json.key
+*.pem
+*.key
+
+# Runtime state & generated creatives
+data/
+*.db
+*.sqlite3
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
